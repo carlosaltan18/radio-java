@@ -19,7 +19,6 @@ public class RadioView extends JFrame {
     private JTextArea displayEstado;
     private JPanel panelModos;
     
-    // Paneles para cada modo
     private PanelRadio panelRadio;
     private PanelReproduccion panelReproduccion;
     private PanelTelefono panelTelefono;
@@ -54,13 +53,10 @@ public class RadioView extends JFrame {
         panelPrincipal.setBackground(new Color(20, 20, 20));
         panelPrincipal.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
         
-        // Panel superior con controles generales
         panelPrincipal.add(crearMenuSuperior(), BorderLayout.NORTH);
         
-        // Panel central con display
         panelPrincipal.add(crearPanelDisplay(), BorderLayout.CENTER);
         
-        // Panel inferior con modos
         panelPrincipal.add(crearPanelModos(), BorderLayout.SOUTH);
         
         add(panelPrincipal);
@@ -79,7 +75,6 @@ public class RadioView extends JFrame {
             BorderFactory.createEmptyBorder(10, 10, 10, 10)
         ));
         
-        // Panel izquierdo - Logo
         JPanel panelLogo = new JPanel(new FlowLayout(FlowLayout.LEFT));
         panelLogo.setBackground(new Color(30, 30, 30));
         JLabel lblLogo = new JLabel("⭐ MERCEDES-BENZ");
@@ -87,7 +82,6 @@ public class RadioView extends JFrame {
         lblLogo.setForeground(new Color(200, 200, 200));
         panelLogo.add(lblLogo);
         
-        // Panel central - Controles de poder y volumen
         JPanel panelControles = new JPanel(new FlowLayout(FlowLayout.CENTER, 15, 5));
         panelControles.setBackground(new Color(30, 30, 30));
         
@@ -168,7 +162,6 @@ public class RadioView extends JFrame {
         JPanel panelContainer = new JPanel(new BorderLayout(5, 5));
         panelContainer.setBackground(new Color(20, 20, 20));
         
-        // Panel de botones de modo
         JPanel panelBotonesModo = new JPanel(new GridLayout(1, 4, 10, 0));
         panelBotonesModo.setBackground(new Color(20, 20, 20));
         panelBotonesModo.setBorder(BorderFactory.createEmptyBorder(5, 0, 10, 0));
@@ -190,7 +183,6 @@ public class RadioView extends JFrame {
         panelBotonesModo.add(btnModoTelefono);
         panelBotonesModo.add(btnModoProductividad);
         
-        // Panel de modos (CardLayout)
         panelModos = new JPanel(new CardLayout());
         panelModos.setBackground(new Color(30, 30, 30));
         panelModos.setBorder(BorderFactory.createCompoundBorder(

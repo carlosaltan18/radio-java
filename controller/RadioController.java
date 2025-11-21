@@ -23,8 +23,6 @@ public class RadioController {
         this.radio = radio;
     }
     
-    // ==================== Métodos Generales ====================
-    
     /**
      * Enciende el radio
      */
@@ -78,7 +76,6 @@ public class RadioController {
         return radio.getEstado();
     }
     
-    // ==================== Métodos Modo Radio ====================
     
     /**
      * Cambia entre FM y AM
@@ -149,9 +146,7 @@ public class RadioController {
     public Emisora[] getEmisorasGuardadas() {
         return radio.getEmisorasGuardadas();
     }
-    
-    // ==================== Métodos Modo Reproducción ====================
-    
+        
     /**
      * Selecciona una lista de reproducción
      * @param indice Índice de la lista
@@ -195,7 +190,6 @@ public class RadioController {
         return radio.getListasReproduccion();
     }
     
-    // ==================== Métodos Modo Teléfono ====================
     
     /**
      * Conecta el teléfono
@@ -282,7 +276,7 @@ public class RadioController {
         return radio.isEnLlamada();
     }
     
-    // ==================== Métodos Modo Productividad ====================
+
     
     /**
      * Planifica un viaje
@@ -314,7 +308,7 @@ public class RadioController {
         return radio.getViajes();
     }
     
-    // ==================== Getters ====================
+
     
     /**
      * Verifica si el radio está encendido
